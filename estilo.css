@@ -1,0 +1,26 @@
+body {
+background:linear-gradient(100deg, #667eea 0%, #764ba2 100%);
+font: normal 15pt Arial;
+}
+
+header {
+    color: white;
+    text-align: center;
+    text-shadow: 6px 6px 10px rgba(0, 0, 0, 0.687);
+}
+
+section {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 400px;
+    margin: auto;
+    box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.379);
+}
+
+footer {
+    color: white;
+    text-align: center;
+    font-style: italic;
+    text-shadow: 6px 6px 10px rgba(0, 0, 0, 0.690);
+}
